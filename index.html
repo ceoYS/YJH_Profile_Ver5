@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>윤제훈 | Business Profile</title>
+    <!-- 폰트: 깔끔하고 가독성이 뛰어난 프리텐다드(Pretendard) 사용 -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 아이콘 -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Pretendard', 'sans-serif'],
+                    },
+                    colors: {
+                        bgLight: '#F8FAFC',    // 라이트 그레이 (배경)
+                        bgWhite: '#FFFFFF',    // 화이트 (카드/컨테이너)
+                        navy: '#1A365D',       // 딥 트러스트 네이비 (메인 텍스트)
+                        orange: '#FF5A36',     // 액션 오렌지 (강조/링크)
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F8FAFC;
+            color: #1A365D;
+            -webkit-font-smoothing: antialiased;
+            scroll-behavior: smooth; /* 네비게이션 클릭 시 부드러운 스크롤 */
+        }
+        /* 스크롤 애니메이션 용 클래스 */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* 카드 호버 효과 */
+        .notion-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .notion-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 20px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+        }
+        /* 타임라인 스타일 */
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 11px; /* 모바일 기준 중앙 정렬 */
+            width: 2px;
+            background-color: #E2E8F0;
+        }
+        @media (min-width: 640px) {
+            .timeline-line::before {
+                left: 11px; /* PC 기준 중앙 정렬 */
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-navy">
+
+    <!-- 상단 고정 네비게이션 바 -->
+    <nav class="fixed top-0 w-full bg-bgLight/90 backdrop-blur-md z-50 border-b border-gray-200/50">
+        <div class="max-w-4xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="font-bold text-lg tracking-tight">YJH<span class="text-orange">.</span></a>
+            <div class="hidden sm:flex gap-6 text-sm font-bold text-navy/70">
+                <a href="#about" class="hover:text-orange transition-colors">About</a>
+                <a href="#experience" class="hover:text-orange transition-colors">Experience</a>
+                <a href="#highlights" class="hover:text-orange transition-colors">Highlights</a>
+                <a href="#contact" class="hover:text-orange transition-colors">Contact</a>
+            </div>
+            <!-- 모바일용 Contact 버튼 -->
+            <a href="#contact" class="sm:hidden text-sm font-bold text-orange">Contact</a>
+        </div>
+    </nav>
+
+    <!-- 메인 컨텐츠 (섹션별 구조화) -->
+    <main class="max-w-4xl mx-auto px-5 sm:px-8 pt-24 pb-20 space-y-24">
+        
+        <!-- Section 1: Hero / Intro -->
+        <section id="about" class="pt-10 sm:pt-16 fade-in-up">
+            <div class="max-w-3xl">
+                <div class="inline-block px-3 py-1 bg-navy/5 text-navy font-semibold text-sm rounded-full mb-6 border border-navy/10">
+                    🚀 Business Profile
+                </div>
+                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                    아이디어를 <br class="hidden sm:block"/><span class="text-orange text-transparent bg-clip-text bg-gradient-to-r from-orange to-[#ff8c73]">매출로 전환</span>하는 연쇄 창업가
+                </h1>
+                <p class="text-xl font-bold mb-4">윤제훈 (Yun Je Hoon)</p>
+                <p class="text-navy/70 text-lg sm:text-xl mb-8 leading-relaxed max-w-2xl">
+                    20세 첫 창업 이후 마케팅·커머스·기획을 아우르며 빠른 실행력과 데이터 기반으로 수익 구조를 구축해왔습니다.
+                </p>
+
+                <div class="flex flex-wrap gap-3">
+                    <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-navy text-white rounded-lg text-sm font-bold shadow-md hover:bg-orange transition-colors">
+                        협업 제안하기
+                    </a>
+                    <a href="https://instagram.com/yunjehoon" target="_blank" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-white border border-gray-200 rounded-lg text-sm font-bold shadow-sm hover:border-orange hover:text-orange transition-colors">
+                        <i data-lucide="instagram" class="w-4 h-4"></i> @yunjehoon
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Key Metrics -->
+        <section class="fade-in-up">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm notion-card flex flex-col justify-center">
+                    <div class="text-sm font-semibold text-navy/50 mb-2">누적 매출 창출</div>
+                    <div class="text-3xl font-extrabold text-orange">11억+</div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm notion-card flex flex-col justify-center">
+                    <div class="text-sm font-semibold text-navy/50 mb-2">첫 창업 나이</div>
+                    <div class="text-3xl font-extrabold text-navy">20세</div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm notion-card flex flex-col justify-center">
+                    <div class="text-sm font-semibold text-navy/50 mb-2">확보 팔로워</div>
+                    <div class="text-3xl font-extrabold text-navy">3.5만명</div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm notion-card flex flex-col justify-center">
+                    <div class="text-sm font-semibold text-navy/50 mb-2">최연소 타이틀</div>
+                    <div class="text-3xl font-extrabold text-navy">본부장</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Core Strengths Grid -->
+        <section class="fade-in-up">
+            <div class="flex items-center gap-3 mb-8">
+                <div class="p-2 bg-orange/10 rounded-lg"><i data-lucide="zap" class="w-6 h-6 text-orange"></i></div>
+                <h2 class="text-2xl font-bold">Core Strengths</h2>
+            </div>
+            <div class="grid sm:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:border-orange/50 transition-colors group">
+                    <div class="w-10 h-10 bg-navy/5 rounded-full flex items-center justify-center mb-4 group-hover:bg-orange/10 transition-colors">
+                        <i data-lucide="rocket" class="w-5 h-5 text-navy group-hover:text-orange transition-colors"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">압도적 실행력</h3>
+                    <p class="text-navy/70 leading-relaxed text-sm">아이디어를 기획에 머물지 않고 즉각적으로 시장에 테스트하며 매출로 전환합니다.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:border-orange/50 transition-colors group">
+                    <div class="w-10 h-10 bg-navy/5 rounded-full flex items-center justify-center mb-4 group-hover:bg-orange/10 transition-colors">
+                        <i data-lucide="git-merge" class="w-5 h-5 text-navy group-hover:text-orange transition-colors"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">비즈니스 구조 설계</h3>
+                    <p class="text-navy/70 leading-relaxed text-sm">타겟 고객의 유입부터 실제 구매 및 수익화까지 전체 파이프라인을 유기적으로 구축합니다.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:border-orange/50 transition-colors group">
+                    <div class="w-10 h-10 bg-navy/5 rounded-full flex items-center justify-center mb-4 group-hover:bg-orange/10 transition-colors">
+                        <i data-lucide="trending-up" class="w-5 h-5 text-navy group-hover:text-orange transition-colors"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">린(Lean) 확장</h3>
+                    <p class="text-navy/70 leading-relaxed text-sm">빠른 실행을 기반으로 사업 모델의 가능성을 검증하고 민첩하게 규모를 확장합니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Experience Timeline -->
+        <section id="experience" class="fade-in-up">
+            <div class="flex items-center gap-3 mb-10">
+                <div class="p-2 bg-navy/10 rounded-lg"><i data-lucide="briefcase" class="w-6 h-6 text-navy"></i></div>
+                <h2 class="text-2xl font-bold">Experience</h2>
+            </div>
+            
+            <div class="relative timeline-line pl-8 sm:pl-10 space-y-10">
+                <!-- Item: 유니브립 -->
+                <div class="relative group">
+                    <!-- Timeline Dot -->
+                    <div class="absolute -left-8 sm:-left-10 mt-1.5 w-6 h-6 bg-white border-4 border-orange rounded-full z-10 group-hover:scale-110 transition-transform"></div>
+                    
+                    <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm notion-card">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-navy flex items-center gap-2">
+                                    유니브립 (UNIVLIP)
+                                </h3>
+                                <p class="text-orange font-semibold text-sm mt-1">공동창업자 · 대표</p>
+                            </div>
+                            <div class="mt-2 sm:mt-0 text-sm font-medium text-navy/60 bg-bgLight px-3 py-1 rounded-full w-fit">2023 – 2025</div>
+                        </div>
+                        <ul class="space-y-2 text-navy/80 text-sm sm:text-base">
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-orange mt-1 shrink-0"></i> <span>대학생 타겟 광고대행사 창업</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-orange mt-1 shrink-0"></i> <span class="font-bold text-navy">창업 1년 내 월 매출 6,800만 원 기록</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-orange mt-1 shrink-0"></i> <span>신한카드, 네이버페이, 필립모리스, 메이투 등 국내외 대기업 캠페인 기획 및 수행</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-orange mt-1 shrink-0"></i> <span>동국대학교 캠퍼스타운 입주 기업 선정</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item: 림픽컴퍼니 -->
+                <div class="relative group">
+                    <div class="absolute -left-8 sm:-left-10 mt-1.5 w-6 h-6 bg-white border-4 border-navy/30 rounded-full z-10 group-hover:border-navy transition-colors"></div>
+                    
+                    <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm notion-card">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-navy flex items-center gap-2">
+                                    림픽컴퍼니
+                                </h3>
+                                <p class="text-navy/70 font-semibold text-sm mt-1">창업자 · 대표</p>
+                            </div>
+                            <div class="mt-2 sm:mt-0 text-sm font-medium text-navy/60 bg-bgLight px-3 py-1 rounded-full w-fit">2023 – 2025</div>
+                        </div>
+                        <ul class="space-y-2 text-navy/80 text-sm sm:text-base">
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-navy/40 mt-1 shrink-0"></i> <span>배드민턴 용품 커머스 사업 구축</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-navy/40 mt-1 shrink-0"></i> <span class="font-bold text-navy">일 최대 1,800만 원, 월 최대 7,300만 원 매출 기록</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-navy/40 mt-1 shrink-0"></i> <span>리닝, 삼화 배드민턴, KBB SPORTS 공식 판매사</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item: (주)디렉터홀딩스 -->
+                <div class="relative group">
+                    <div class="absolute -left-8 sm:-left-10 mt-1.5 w-6 h-6 bg-white border-4 border-navy/30 rounded-full z-10 group-hover:border-navy transition-colors"></div>
+                    
+                    <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm notion-card">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-navy flex items-center gap-2">
+                                    (주)디렉터홀딩스
+                                </h3>
+                                <p class="text-navy/70 font-semibold text-sm mt-1">마케팅본부장</p>
+                            </div>
+                            <div class="mt-2 sm:mt-0 text-sm font-medium text-navy/60 bg-bgLight px-3 py-1 rounded-full w-fit">2025</div>
+                        </div>
+                        <ul class="space-y-2 text-navy/80 text-sm sm:text-base">
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-navy/40 mt-1 shrink-0"></i> <span>피부과 프랜차이즈 본사 마케팅 전략 및 예산 총괄</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-navy/40 mt-1 shrink-0"></i> <span>디렉터의원 강남점 개원 마케팅 초기 전략 및 컨셉 기획</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-orange mt-1 shrink-0"></i> <span class="font-bold text-orange">사내 최연소 본부장 선임</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item: 산호초메디컬 -->
+                <div class="relative group">
+                    <div class="absolute -left-8 sm:-left-10 mt-1.5 w-6 h-6 bg-white border-4 border-navy/30 rounded-full z-10 group-hover:border-navy transition-colors"></div>
+                    
+                    <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm notion-card">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-navy flex items-center gap-2">
+                                    산호초메디컬
+                                </h3>
+                                <p class="text-navy/70 font-semibold text-sm mt-1">공동창업자</p>
+                            </div>
+                            <div class="mt-2 sm:mt-0 text-sm font-medium text-navy/60 bg-bgLight px-3 py-1 rounded-full w-fit">2024 – 2025</div>
+                        </div>
+                        <ul class="space-y-2 text-navy/80 text-sm sm:text-base">
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-navy/40 mt-1 shrink-0"></i> <span>대학생 대상 비급여 의료 플랫폼 기획 및 운영</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-navy/40 mt-1 shrink-0"></i> <span>전국 주요 대학 총학생회 제휴 및 유입 채널 구축, 주요 병의원 서비스 인프라 확보</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item: 기타 프로젝트 Grid -->
+                <div class="relative group">
+                    <div class="absolute -left-8 sm:-left-10 mt-1.5 w-6 h-6 bg-white border-4 border-navy/30 rounded-full z-10 group-hover:border-navy transition-colors"></div>
+                    
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm notion-card">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-bold text-navy text-lg">에셋코치 <span class="text-sm font-normal text-navy/60">(@assetcoach0)</span></h3>
+                                <span class="text-xs font-semibold px-2 py-1 bg-bgLight text-navy/70 rounded-md">2024</span>
+                            </div>
+                            <p class="text-sm font-semibold text-navy/70 mb-2">공동창업자</p>
+                            <p class="text-sm text-navy/80">경제 콘텐츠 인스타그램 운영 (팔로워 3.5만 명 확보)</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm notion-card">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-bold text-navy text-lg">(주)텐덤</h3>
+                                <span class="text-xs font-semibold px-2 py-1 bg-bgLight text-navy/70 rounded-md">2024</span>
+                            </div>
+                            <p class="text-sm font-semibold text-navy/70 mb-2">PM (Product Manager)</p>
+                            <p class="text-sm text-navy/80">‘애드캠퍼스’ 및 ‘베어유’ 서비스 기획</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Highlights & Education Grid -->
+        <section id="highlights" class="fade-in-up grid md:grid-cols-2 gap-8">
+            <!-- Highlights -->
+            <div>
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="p-2 bg-orange/10 rounded-lg"><i data-lucide="award" class="w-6 h-6 text-orange"></i></div>
+                    <h2 class="text-2xl font-bold">Highlights</h2>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm h-full">
+                    <ul class="space-y-6 text-navy/80">
+                        <li class="flex items-start gap-4">
+                            <div class="bg-orange/10 p-2 rounded-full shrink-0"><i data-lucide="star" class="w-4 h-4 text-orange"></i></div>
+                            <div>
+                                <p class="font-bold text-navy">건국대학교 ‘학생 창업 대표자 30인’ 선정</p>
+                                <p class="text-sm text-navy/50 mt-1">2024</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="bg-orange/10 p-2 rounded-full shrink-0"><i data-lucide="trophy" class="w-4 h-4 text-orange"></i></div>
+                            <div>
+                                <p class="font-bold text-navy">Connect 창업 아이디어톤 최우수상</p>
+                                <p class="text-sm text-navy/50 mt-1">팀장, 2024</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="bg-orange/10 p-2 rounded-full shrink-0"><i data-lucide="shopping-bag" class="w-4 h-4 text-orange"></i></div>
+                            <div>
+                                <p class="font-bold text-navy">KBB SPORTS 전국 최다 판매처 선정</p>
+                                <p class="text-sm text-navy/50 mt-1">2024.12</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="bg-orange/10 p-2 rounded-full shrink-0"><i data-lucide="trending-up" class="w-4 h-4 text-orange"></i></div>
+                            <div>
+                                <p class="font-bold text-navy">토스증권 실전투자대회 Top 100</p>
+                                <p class="text-sm text-navy/50 mt-1">3,000만 원 리그, 2025.05</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Education & Military -->
+            <div class="space-y-8">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="p-2 bg-navy/10 rounded-lg"><i data-lucide="graduation-cap" class="w-6 h-6 text-navy"></i></div>
+                        <h2 class="text-2xl font-bold">Education</h2>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm flex items-center gap-5">
+                        <div class="w-14 h-14 bg-bgLight rounded-full flex items-center justify-center shrink-0">
+                            <i data-lucide="book-open" class="w-6 h-6 text-navy/60"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-lg text-navy">건국대학교</p>
+                            <p class="text-sm text-navy/70 mt-1">산업공학과 재학 (2029년 2월 졸업 예정)</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="p-2 bg-navy/10 rounded-lg"><i data-lucide="shield-check" class="w-6 h-6 text-navy"></i></div>
+                        <h2 class="text-2xl font-bold">Military</h2>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm flex items-center gap-5">
+                        <div class="w-14 h-14 bg-bgLight rounded-full flex items-center justify-center shrink-0">
+                            <i data-lucide="flag" class="w-6 h-6 text-navy/60"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-lg text-navy">대한민국 공군</p>
+                            <p class="text-sm text-navy/70 mt-1">기반통신체계정비병 (2025 – 2027.08)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Contact & Footer -->
+        <section id="contact" class="fade-in-up mt-10">
+            <div class="bg-navy rounded-3xl p-10 sm:p-14 text-center text-white relative overflow-hidden">
+                <!-- 배경 꾸미기 요소 -->
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl -mr-20 -mt-20 pointer-events-none"></div>
+                <div class="absolute bottom-0 left-0 w-40 h-40 bg-orange/20 rounded-full blur-2xl -ml-10 -mb-10 pointer-events-none"></div>
+                
+                <h2 class="text-3xl sm:text-4xl font-extrabold mb-4 relative z-10">Let's Work Together</h2>
+                <p class="text-white/80 text-lg mb-10 max-w-lg mx-auto relative z-10 font-light">
+                    새로운 비즈니스 제안과 네트워킹은 언제나 환영합니다.<br class="hidden sm:block"/> 편하게 연락 남겨주시면 회신드리겠습니다.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4 relative z-10">
+                    <a href="mailto:yjh4334@naver.com" class="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 bg-orange text-white font-bold rounded-xl hover:bg-[#e64e2e] transition-colors shadow-lg shadow-orange/30">
+                        <i data-lucide="mail" class="w-5 h-5"></i> yjh4334@naver.com
+                    </a>
+                    <a href="tel:010-4170-1644" class="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-bold rounded-xl hover:bg-white/20 transition-colors border border-white/20">
+                        <i data-lucide="phone" class="w-5 h-5"></i> 010-4170-1644
+                    </a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-10 text-navy/40 text-sm font-medium">
+                © 2025 Yun Je Hoon. All rights reserved.
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 아이콘 및 스크롤 애니메이션 초기화 -->
+    <script>
+        // Lucide 아이콘 렌더링
+        lucide.createIcons();
+
+        // 부드러운 스크롤 등장 애니메이션 (Intersection Observer)
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fade-in-up').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
